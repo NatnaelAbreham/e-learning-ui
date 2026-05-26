@@ -10,7 +10,7 @@ const Header = () => {
       {/* Flash Message */}
       {showFlash && (
         <div
-          className="bg-gradient-to-r from-yellow-400 to-orange-500 text-black text-center py-2 text-xs md:text-sm font-semibold cursor-pointer relative"
+          className="bg-gradient-to-r from-blue-400 to-blue-500 text-black text-center py-2 text-xs md:text-sm font-semibold cursor-pointer relative"
           onClick={() => setShowFlash(false)}
         >
           🔥 LIMITED TIME OFFER: Get 20% off on all courses! Enroll Today
