@@ -10,11 +10,12 @@ import ExpertGuidance from "./components/ExpertGuidance";
 import ContactForm from "./components/ContactForm";
 import Footer from "./components/Footer";
 import FinalCTA from "./components/FinalCTA.jsx";
+import {Department,Job} from "./demo/Demo1.jsx";
 
 function App() {
   return (
     <div className="font-poppins">
-      <Header />
+    {/*   <Header />
       <HeroSection />
       <TrustedBy />
       <CoursesSection />
@@ -25,7 +26,10 @@ function App() {
       <ExpertGuidance />
       <ContactForm />
       <FinalCTA />
-      <Footer />
+      <Footer /> */}
+
+      <Department />
+      <Job />
     </div>
   );
 }
